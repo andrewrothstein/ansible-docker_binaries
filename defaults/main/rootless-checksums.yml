@@ -920,3 +920,163 @@ docker_binaries_rootless_extras_checksums:
       armhf: sha256:1da322d673c781610098a1ae06ba2127919ad36d002323e7fccb06cd2e0b8893
       # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.5.2.tgz
       x86_64: sha256:a74f5df15ca3c9f8f2ae33ca23a0d674513f4ec8af0c0c12354a2185eb085072
+  '29.5.3':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.5.3.tgz
+      aarch64: sha256:82054ecf571998239861df30abb1fa1344a741d94d49687fb2d25d430bd47815
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.5.3.tgz
+      armel: sha256:ef4f21d7f96df1768d701fefa519bdffa168cd111c72bd33e353204cd6c7e8a1
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.5.3.tgz
+      armhf: sha256:9d1e9c21341984ba8786a983608fb8e737373253ec6dbc814f9ff2a5e82f9450
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.5.3.tgz
+      x86_64: sha256:d72857c2026f067838fef6fca9ee5e632d41757a23ff6ba04dbceb6033989d29
+  '29.6.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.6.0.tgz
+      aarch64: sha256:5955f7a782fa4fba6e05cc07249cb7d8278f2f0383e845b1948b82a1110f08e6
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.6.0.tgz
+      armel: sha256:29e3dbb0d9b7cab38979fc0fda20505f5b79896c22122cab2e082b847194601b
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.6.0.tgz
+      armhf: sha256:a885f767c0e22106fa373ad9e13033916974aadb4d80fd301734e21354765db2
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.6.0.tgz
+      x86_64: sha256:449460e9419253a438bc16d28c86736380f20171dfbf52c0e0af5ab597d3e06b
+  '29.6.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.6.1.tgz
+      aarch64: sha256:084dcf0aec0dfdebb9b2e004eb5f5b15e19124e40a51ce38e1b8419a4fc0503a
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.6.1.tgz
+      armel: sha256:6f85a2541b760452abb95076048e7f849f717164748304bde6e5b47d9ed13064
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.6.1.tgz
+      armhf: sha256:408b771e9f718927448bf47a25ca38a983b09fdcf75674f6e9d761770692a801
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.6.1.tgz
+      x86_64: sha256:43e2450df3797e78a8a4e57fef0540f95109a4937c8f1af4294721bda2e3fb67
+  '29.6.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.6.2.tgz
+      aarch64: sha256:5f5f379166ac52e54941b3fe31e73b0796e20f2628e6a4e82b4863ed52e6751b
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.6.2.tgz
+      armel: sha256:6ca0acfc34c52eed5e924689a2f144430fd0febf619c340c9e0808777926408f
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.6.2.tgz
+      armhf: sha256:57cd896d15ea20b06862d231c9a04fd52097c4d5946dfe4a935a588ec508a344
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.6.2.tgz
+      x86_64: sha256:72c863f215d873c251e95f3818f96493d2b733dc66d2c7f154f983091a3a5cd9
+  '29.7.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.7.0.tgz
+      aarch64: sha256:b771d07674ddf36736318885ee55bfc5279fae5afb079132401289d7f672233a
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.7.0.tgz
+      armel: sha256:c63c5f2afd1c984d77381aeb34649fa7750ebd424dd21990fbe7002cdf908c69
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.7.0.tgz
+      armhf: sha256:86018e5a26a14910e9931d9b5b727f6b9ca3e6cc909979d9ae3de7729a4d1254
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.7.0.tgz
+      x86_64: sha256:1bdefa135c28a287c77508e08429835d3b28850d69a0cf0b0cc008130df2d0b3
+  '29.7.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.7.1.tgz
+      aarch64: sha256:6b40034a336763bcd2e3fabc247c7812c607f3448d74a5574292e045e1e776d2
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.7.1.tgz
+      armel: sha256:429a8a4bd783f0909bc2898308df2ac0c88c7e25292004a8dae1f7bfff829ac2
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.7.1.tgz
+      armhf: sha256:770d95b8803a53271eb2ce0e458cdc525588b1a3762836aa19760926c1d79a6c
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.7.1.tgz
+      x86_64: sha256:c0d8e59aa3ceae9001996be27211de5844d94efbd34d4781b6b49d3922e75218
+  '29.7.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.7.2.tgz
+      aarch64: sha256:2d0ac45f7cb4e5272202a49077b031b9df7ae32ae6a6d06b10ed7246be4ddf0c
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.7.2.tgz
+      armel: sha256:825f1f985f8710eadb5c1778cdd82df07d73c5c49bacd82ce0214d8302d2dd32
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.7.2.tgz
+      armhf: sha256:bc3eabbe9b1a3d348f0564a65cfe4676158d2e64019b72e6acfee83da39888fc
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.7.2.tgz
+      x86_64: sha256:15a5cb81f2c5cf15ea21427f2e8241eac0deb2221175f993b5e76926e705ec6a
+  '29.8.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.8.0.tgz
+      aarch64: sha256:8e568a023a9319a34b2436e3eeb7b446b8ecb43f665a1c27bfa88ead6ba95832
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.8.0.tgz
+      armel: sha256:8089a7d4fab00aac59058af2b281f127e3e754aeeba6c91e57c73f779f0a0251
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.8.0.tgz
+      armhf: sha256:a325d7a7d09e48e3918b7a58aa9dfa6056f725cb9d381536a29464ab974699a6
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.8.0.tgz
+      x86_64: sha256:146bce153a403e2e52587c6c50faf1f608b72dc5cbb7e8c000924c84626137ce
+  '29.8.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.8.1.tgz
+      aarch64: sha256:3890bed82dc432e9fed7e52efcc18bb82647cd7beae45b03e9e2a2f6c3282c66
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.8.1.tgz
+      armel: sha256:f693e0c9955797acb496c48eb0dc1610acf6314f4243daa2b84fdf9e8d6e2b11
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.8.1.tgz
+      armhf: sha256:646863fe362248a92c12fbd1dc5ffdbaf1227948543c915079660c0d05809bd4
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.8.1.tgz
+      x86_64: sha256:8f1ed16fc6913241e599af6234a7f30502bde6e73bebbbc7176b17802d967d49
+  '29.8.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.8.2.tgz
+      aarch64: sha256:f8f759dfeecb5bbe2c963232a1b9380e133f677dc0579263e4ca04c69f40aa47
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.8.2.tgz
+      armel: sha256:d97d4f6867063236545f3cabff790773e8130156cfd427ed04c4992296c1fb6d
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.8.2.tgz
+      armhf: sha256:f60b5e1d43d3231dc25ddb1c474c03774dbb6d54ada97051f20a7e314bab8887
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.8.2.tgz
+      x86_64: sha256:707ebf6a5afd88104086e7b6749997b2366e816aeaf2c3ef2305b08fde9ee007
+  '29.9.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.9.0.tgz
+      aarch64: sha256:f1b76a0721101e15c1eabeccf08751c0d42206defe06422de2e4b8897fc0f129
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.9.0.tgz
+      armel: sha256:58da4117898ef0f5a25b2d02b5bafef6ad5b16aff5d41a9590b2691b2ecc9286
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.9.0.tgz
+      armhf: sha256:8b5c2bb938ae8329423a8b58fada1b8eadb581956e2263d571e32823a1a2105c
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.9.0.tgz
+      x86_64: sha256:6b4a2e085a1e4ade5ba3de99fd770a0a9b53c719e6bf6b1632242bf4b068adb6
+  '29.9.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.9.1.tgz
+      aarch64: sha256:6775e2fa1d128f9bf2ad5d5b3f4402314c16a1583ad204f06bb72044ee7cd840
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.9.1.tgz
+      armel: sha256:6de8c69777d26e1e1b67630402208eb673c9143928090270b2a66e72d28e123f
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.9.1.tgz
+      armhf: sha256:a4542d2da7197a076d6277b081639fa501f811b593d216f53c43ebd31a483e2e
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.9.1.tgz
+      x86_64: sha256:c87668896a3fced2e715324e9fb6a0634aba3e5d8408a471f6bc23dc476662af
+  '29.9.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.9.2.tgz
+      aarch64: sha256:6b7da07c75eee49353657fdc3b9d7e8f4abe44bdd3fd735eaa8e1b0bc3fbc797
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.9.2.tgz
+      armel: sha256:6e21c45544aa6b6a1ec909e8f5c6562c25838dea138881d3f8f04d956260eb9f
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.9.2.tgz
+      armhf: sha256:be2c0cd86d38c827b6910e14990a6e111d9e41a9f9bf51a4ef638d6eb0f74e4d
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.9.2.tgz
+      x86_64: sha256:f2663b230a7afc13dea88fc589685331d01f5f3fc458b92ab40e2388db452ed2
+  '29.9.3':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.9.3.tgz
+      aarch64: sha256:867bbb01a3df1566681ccf53da8255434d4ca2cc84a304111604b6ee6130c349
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.9.3.tgz
+      armel: sha256:bc7948c759291968c8a3bbbdf3b38f10d8a3b53db548e949e6f0aab00af309e7
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.9.3.tgz
+      armhf: sha256:90e919542d2d8d0dfc85688db60802be5cbe0639b3577ec61329123323e986f4
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.9.3.tgz
+      x86_64: sha256:c41b7194dca722fe929bc0225fc87f3166c97e67d50a521533b0b23f3c79a466
+  '29.10.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.10.0.tgz
+      aarch64: sha256:6d08caae6a61e58f86c21dc94bcbf87f2b7a82bb634ef051243004a7f92f9e07
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.10.0.tgz
+      armel: sha256:f9ce55dbb00a2023783acca2773e3b1f25b44f49d0aab431bca823c27dd43ab9
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.10.0.tgz
+      armhf: sha256:ab1c0ac3b3374a8e12d0a7f585778475a99d8b74494fc0a6f325343e8eceac94
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.10.0.tgz
+      x86_64: sha256:a4ad65be3921ac3e45f3fe69893f5edbd078cb3b4a6499fe13288053553dce25
+  '29.10.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.10.1.tgz
+      aarch64: sha256:9b677eb3bb0ce21c4e6aae3e44678309250f1aa6fbc95f66a94de7b88b04e45b
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.10.1.tgz
+      armel: sha256:976e508d9a256322921948933798732c7b2eca875dcd8182678468b57572be0a
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.10.1.tgz
+      armhf: sha256:be4c104a5b99b568671bdf29be129fcb23a08f9f0c7e3fcacd311a4593cfbff7
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.10.1.tgz
+      x86_64: sha256:11eb5fa9a88e5971e71713aa277dbd916b7d368c6625844cacffa1c42b8df60c

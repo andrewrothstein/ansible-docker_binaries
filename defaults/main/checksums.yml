@@ -1394,3 +1394,243 @@ docker_binaries_checksums:
       x86_64: sha256:c009f71f34870f91c568d328834e9284b3f28f08eca92f39aa95f35db7a2c22c
       # https://download.docker.com/mac/static/stable/aarch64/docker-29.5.2.tgz
       aarch64: sha256:e4914a334e71297dd1b172f0332d5045539e12d00429ddc330da9d2ad0e3995a
+  '29.5.3':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.5.3.tgz
+      aarch64: sha256:02eea44490f1f39ce340fe0bc74124002d957bacaa574d66345fbb353381362d
+      # https://download.docker.com/linux/static/stable/armel/docker-29.5.3.tgz
+      armel: sha256:021164a58d6b6b369938ef8a3bea8a4529664613221f64fa86bc65c59c406ef4
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.5.3.tgz
+      armhf: sha256:b1242a5593e2dfaf089a9544a166489354a3a2ec43032d6d107159b39ce1f279
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.5.3.tgz
+      x86_64: sha256:34eea64e9c3435f5af1b760827a56a561cd67fc2d6e9cd1813b8bb1e3ff7930b
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.5.3.tgz
+      x86_64: sha256:db73fa6cdeb6a5a3b646fe18dec4cdb48ade3b5cea6bc069afcc389b5d1cb819
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.5.3.tgz
+      aarch64: sha256:a579c5fb15bebb35dc443cdf6f17b076b6c90afa6cd0e51463b1608e5b235536
+  '29.6.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.6.0.tgz
+      aarch64: sha256:17aede86d504841427b92e52d8ebb50d3fa67e5fd6d6a90a4224dfc81cd79ebc
+      # https://download.docker.com/linux/static/stable/armel/docker-29.6.0.tgz
+      armel: sha256:9acd73fddcbef8c2123f1cd70e93aa57329fc10138bd0f2dbcbafba7ced69e3a
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.6.0.tgz
+      armhf: sha256:e6b65dcf3f506f432eba79fef979b27291cddcdb48dad7de3de6cd17ac953ae4
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.6.0.tgz
+      x86_64: sha256:4d2f6782406b56eb43a519ad5078a6a79abe4d663328acb69136aceff5e05224
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.6.0.tgz
+      x86_64: sha256:74ed2389fe274bab26ff0a5e109048616a0e5cdc748a2a4f312880eda888269c
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.6.0.tgz
+      aarch64: sha256:bae637173cad59bc513b3fa26136e68a68684a65c472db501168e6c5d6a36d74
+  '29.6.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.6.1.tgz
+      aarch64: sha256:917a4bb83565bcacb38c430f08daae8b59db3256331ac23f22394f0542509881
+      # https://download.docker.com/linux/static/stable/armel/docker-29.6.1.tgz
+      armel: sha256:5fe49deddd3eb14660348f1ced59fef969fc8025858884987f6042488804da0f
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.6.1.tgz
+      armhf: sha256:591ba3360d9a80f0f980192761f6857cc829a8e5967416edf80444e7b92b4eb1
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.6.1.tgz
+      x86_64: sha256:b0df4a43a98d7ecb708acbdb5a34a3416e13b6e39bcbbdf296f51f0f3442b29f
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.6.1.tgz
+      x86_64: sha256:4dd10d89a3481de4903a791f6ea84f30fc18b892e9ae8b8035b4d1ddd9351e73
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.6.1.tgz
+      aarch64: sha256:2e38a0fc5e90520f32bfa4b951984f4684e46042ef855ed2c6a98f015e4284ba
+  '29.6.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.6.2.tgz
+      aarch64: sha256:8d16d8b3b158c132a9fb9963d4b4345746f925e287e154c9ed880ac257baf292
+      # https://download.docker.com/linux/static/stable/armel/docker-29.6.2.tgz
+      armel: sha256:e93bcd3a141a73ab6066e1a02d12b14503fc361501066cea1f9a9d9084c71147
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.6.2.tgz
+      armhf: sha256:17a0d5461210d24ba1b7a2d724a7061c8feb1683b28c68f4aa1ccba5867cdae1
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.6.2.tgz
+      x86_64: sha256:d6204aea92238e2453d5445c885b9d2e5eb8f82915568ec50edf9dbe12a3ac74
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.6.2.tgz
+      x86_64: sha256:9a72a1c1a331885aadf7948e3da8e3c5c88c5e813474bb82dce7cc72450487bf
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.6.2.tgz
+      aarch64: sha256:86f86ad4b2119ec55aa50224f15ceb4c94a198f8ae153bb32318d7da589749da
+  '29.7.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.7.0.tgz
+      aarch64: sha256:076dab911fae485bd3f374b62136c201b903b5b6bbddd579a689390fa1162ef6
+      # https://download.docker.com/linux/static/stable/armel/docker-29.7.0.tgz
+      armel: sha256:a668b35c2640252a9ddac4e07af5361d3ab4bbb76e735c0282c11787443d34b7
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.7.0.tgz
+      armhf: sha256:dba965013e2408b085b178b5f671f22e1f0bc26bc2d44218cfcc975290fcf530
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.7.0.tgz
+      x86_64: sha256:5812ccd5948835af1522c331ba830e07442d4f31ebb597ff2480ff0a2c74b7bb
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.7.0.tgz
+      x86_64: sha256:5ad442cc038e6745a3636ea2af9d2316fafaf8b85762714e90608f9dc8e8176c
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.7.0.tgz
+      aarch64: sha256:7810c6d2e16af0c95a963b14ecbf5a0117dbe516128f67467a8c08b871025f2e
+  '29.7.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.7.1.tgz
+      aarch64: sha256:4eb4d1b21131897ed3990aac31039161bf4bdd07fcfb733e996010319ff4e069
+      # https://download.docker.com/linux/static/stable/armel/docker-29.7.1.tgz
+      armel: sha256:1386bf2738660824b6ff54d6b6b2b174ae404bb9bc62a2f4883147da0a2ed90a
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.7.1.tgz
+      armhf: sha256:8f77a6d324589e06a4a05a56b00de2607f8a6fbd805e2b0126edce6d6ecd6036
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.7.1.tgz
+      x86_64: sha256:0fcea2a8b4d1b54ccc9010e3451b78504a369d414f37eb3bb79300e1b5c22ce6
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.7.1.tgz
+      x86_64: sha256:f7aa447d9b02fc1798df31c73a1f2797d4b23336ff11bce0972b778582ee6526
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.7.1.tgz
+      aarch64: sha256:231bc78e848661427925aea1081950ba1bebd1a6f7d4581dc6929ddef7fa7d9d
+  '29.7.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.7.2.tgz
+      aarch64: sha256:43d143448adf2c2787704e7d7704fd6d62d367a54c5edaef0a3f75509cb0938d
+      # https://download.docker.com/linux/static/stable/armel/docker-29.7.2.tgz
+      armel: sha256:44499949871ab049f1649e87caf46cdd52a5193bc3b700a9e7614641738a440f
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.7.2.tgz
+      armhf: sha256:e9d0ba1b419d0c7a83ecec33c4c1ca8ac1e4f36b41c7254d5a816f766f106a59
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.7.2.tgz
+      x86_64: sha256:803d433f226db4776e1768fd319fc6c6e4935a456acf84fcc0080818b854bc8f
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.7.2.tgz
+      x86_64: sha256:fb1f1aa7ac7af4364165b9eadfda92e96c8ced508fca74f53079719891367438
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.7.2.tgz
+      aarch64: sha256:b8683ed19d1f06048a496f9b8429e2c71d0b088d475b7487c054ea3666c02a3c
+  '29.8.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.8.0.tgz
+      aarch64: sha256:1462a696be6029bd478d7d60d7f3c31cdd15affd1178a4a278aaf4a1d1b7f8b5
+      # https://download.docker.com/linux/static/stable/armel/docker-29.8.0.tgz
+      armel: sha256:4e1c84f402a2d7686bb063b9220b86e70e02bdcbc12b7ea87fe18359832e8f5a
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.8.0.tgz
+      armhf: sha256:e5fc27c730a503192c2bcd5462f9316a0626c6b62d7b8cff9fe41116f740b0aa
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.8.0.tgz
+      x86_64: sha256:cc21815cf1e2efed867dc9c8b96b46ffed8ea176ffab32b0aacb54726ded8f25
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.8.0.tgz
+      x86_64: sha256:aeb74337d43dc9f863d056760e156daa71f9462ffdc0f836a14f1528fa1f0f13
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.8.0.tgz
+      aarch64: sha256:3f37afe51f8f53f224192099a76a454a62eb6100d426738da17fdf8472cf4b5f
+  '29.8.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.8.1.tgz
+      aarch64: sha256:667395fbffab52901b80181dfbb39ea76da2fbd7642c4fbddd24e42146b07b48
+      # https://download.docker.com/linux/static/stable/armel/docker-29.8.1.tgz
+      armel: sha256:ada2e13f8ee7c0a9508960f4b3ee9f805c6b83d3e961fe21038424a30f11fbec
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.8.1.tgz
+      armhf: sha256:f826814bbceecec9d85416ebacd8fdaa8c24662534c9ea85d56078a0d1c06807
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.8.1.tgz
+      x86_64: sha256:d8db66739d2e28d4933786d73e918d9be643a67fbd835db1bf740d650a259e70
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.8.1.tgz
+      x86_64: sha256:de42b6bb38d0ea08333cdddc18b054d61d4c9f003b3616ae55d85ccea72c47c9
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.8.1.tgz
+      aarch64: sha256:5a8f5604d7673202b2af925229d15eb4bbb86f7f542e4ac8cd7aa3f14cfa0f8b
+  '29.8.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.8.2.tgz
+      aarch64: sha256:76a624e4a8e5da654d1150e808175125efb5a6f1b6aa1cbd9caee18f51047a50
+      # https://download.docker.com/linux/static/stable/armel/docker-29.8.2.tgz
+      armel: sha256:9a72a475ace02734742dd73f91218f06adad17b7550ced721189e50e8e0a9857
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.8.2.tgz
+      armhf: sha256:ca973022fed39c5944dc72046b95e0e925d94f29ca78983a164e9126214a2e29
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.8.2.tgz
+      x86_64: sha256:995d1ef289677f74fd58d8d2c35727b6a4ee389c69db8638a3e42d0487aa5b0f
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.8.2.tgz
+      x86_64: sha256:384d9b259c1efd2265e6a0ff05512d5998035df0877053cb7763405caf17ca23
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.8.2.tgz
+      aarch64: sha256:5ffa2bafbabe073470f0333f4a129599230b73d1170bb61146b3d9b08e1d1325
+  '29.9.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.9.0.tgz
+      aarch64: sha256:811f6eee271678fc98dbe5c4d896c00fc5fe2daa4f7a37069c17abc036eab85b
+      # https://download.docker.com/linux/static/stable/armel/docker-29.9.0.tgz
+      armel: sha256:7a80f8b98c3892d512cd63be289296343d75b3871cde8f2040dd85f474fc1279
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.9.0.tgz
+      armhf: sha256:1f0ef76dbfda7c3ee97d566b2620dbafb2497454bd9c973e953178f03a62b766
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.9.0.tgz
+      x86_64: sha256:33e1ab8b63d14bca449f7a3d30d7f6aa669daa544e60a86b17fec87f61afe2b4
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.9.0.tgz
+      x86_64: sha256:65a7885c563226dba96c31d1a7aa78ee098199dc1c1f111582673544c91ad8de
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.9.0.tgz
+      aarch64: sha256:c640fd61d9ba801e0ea282fd0df344d6943efd1994c7454537707cdb7a3d3e0b
+  '29.9.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.9.1.tgz
+      aarch64: sha256:3e93cc6d1a686456a3b18eefdde26467a837a7a2b257af22e27cba1dbc1b2018
+      # https://download.docker.com/linux/static/stable/armel/docker-29.9.1.tgz
+      armel: sha256:a00eba71cbfec1af4b2ab212c5156f36b079b3191cf32dba1384a64f9ae060fd
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.9.1.tgz
+      armhf: sha256:b13646f48d2f8e7703b5fc86435088ceff6474e0a35ffb91656acddd70c2c519
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.9.1.tgz
+      x86_64: sha256:c158ecc55adb3afb01bbd3539ed3b997d20c26dbdc418080506cc1bf5243ff57
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.9.1.tgz
+      x86_64: sha256:9fc063bfae58ecf3c46e7528beaad9814968f7e624e9ba04a7f5cba5becad26c
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.9.1.tgz
+      aarch64: sha256:7f2c1637313578046e7dd61153e4e4cd1188d83a1e4b71825ab914776c208460
+  '29.9.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.9.2.tgz
+      aarch64: sha256:873b3e0207857c3b2f28392fb922f3ea6efe37620c16d4d4aaf2fef409c90b73
+      # https://download.docker.com/linux/static/stable/armel/docker-29.9.2.tgz
+      armel: sha256:520599984fa668b09fb7d17a3a25daa4254107d21bcc8769a52fe38b7aabc7ca
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.9.2.tgz
+      armhf: sha256:7b911fe928d628e4eb6af8714d9ac8ad38b450649b05f3966e54994e6d25f21b
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.9.2.tgz
+      x86_64: sha256:9ac225999fd5e863f7694c728ef23d480616b1e5639328fa309befd4243d69eb
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.9.2.tgz
+      x86_64: sha256:089c3f618df88bdef4f1257d9d604499136a1ec5168b67d194c260acad2b522f
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.9.2.tgz
+      aarch64: sha256:ea8a2ce5ac31f9f5f3fb711a7a485e1e46cc7a69798a629a70306f6e6af25b7a
+  '29.9.3':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.9.3.tgz
+      aarch64: sha256:1b27fd739378ef938401e81ce5afb73b7ad7432d4f598814a9ff5f826bb464d2
+      # https://download.docker.com/linux/static/stable/armel/docker-29.9.3.tgz
+      armel: sha256:1038133e49ee783d4fc824eca350bfae568780a9d496fb15f0d6bf0ce8e27872
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.9.3.tgz
+      armhf: sha256:946aa2687200ed7e63cc2481c2cb4f4bf1aff9b88a1abc74dbf70050a361fd64
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.9.3.tgz
+      x86_64: sha256:3fb5d1f13014c18cc54945bc177c58a9056a482dada031e17d12cf2e6922c973
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.9.3.tgz
+      x86_64: sha256:f7d8f835391cd0a8c676d9a8d2547f909da6a2d029595943b0ce8d5f169abe47
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.9.3.tgz
+      aarch64: sha256:79145e169bca0b9571d02de8e1cd311a36e0e8fdb4599b6661a87b1bb3afbe13
+  '29.10.0':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.10.0.tgz
+      aarch64: sha256:6e5159e8b5615e0c0c2954a2a1a2a12bc65f5d9b603595dba24a10cb367408cd
+      # https://download.docker.com/linux/static/stable/armel/docker-29.10.0.tgz
+      armel: sha256:b3e626f7560728eb601687da86c27edf9b7dd71f6a0f00737baeeb607c0f1d68
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.10.0.tgz
+      armhf: sha256:08757af1f923c25d170211a1de8acc4e69e9cfbe7b5af63dd787afe2057efd5f
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.10.0.tgz
+      x86_64: sha256:7c1ebadc65c716cdc6d35fc78759ed0e4317debf43c21dd12f066f2006999def
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.10.0.tgz
+      x86_64: sha256:18fd600a2fc0bc2e62f34f66b0fd717dc2a774aa533bf3cef98011b9d37e0459
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.10.0.tgz
+      aarch64: sha256:84025e01f7716eb8bd1064c49a9d2b3a38547fa963983e81017c73ee8c5d540b
+  '29.10.1':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz
+      aarch64: sha256:a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e
+      # https://download.docker.com/linux/static/stable/armel/docker-29.10.1.tgz
+      armel: sha256:0a5d05059d3d82099a35ec7326120f4789f43b1b238ecc318242b178b986f09c
+      # https://download.docker.com/linux/static/stable/armhf/docker-29.10.1.tgz
+      armhf: sha256:64e904668b30def335d933d5318b6310927a90a68570073d81741af78e71b1fd
+      # https://download.docker.com/linux/static/stable/x86_64/docker-29.10.1.tgz
+      x86_64: sha256:061642059fa7f2ed9b2f04a327a951cff4249585cf04b2661c2a6539197c9962
+    mac:
+      # https://download.docker.com/mac/static/stable/x86_64/docker-29.10.1.tgz
+      x86_64: sha256:3dc940c19679e254a9d03930af5fa03aeff14b35200b0d5945e1b018eba60e7f
+      # https://download.docker.com/mac/static/stable/aarch64/docker-29.10.1.tgz
+      aarch64: sha256:c4fc3a3afe720b76a23d499a8f43d5b9774a09f7b85f1af75d9005b32a7b2cf4
