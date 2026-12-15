@@ -60,6 +60,6 @@ dl_ver() {
     cat "$DIR/rootless.yml" >> defaults/main/rootless-checksums.yml
 }
 
-for v in "${@:-29.10.1}"; do
+for v in "${@:-29.10.2}"; do
     dl_ver "$v"
 done

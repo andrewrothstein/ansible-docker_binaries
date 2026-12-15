@@ -1080,3 +1080,13 @@ docker_binaries_rootless_extras_checksums:
       armhf: sha256:be4c104a5b99b568671bdf29be129fcb23a08f9f0c7e3fcacd311a4593cfbff7
       # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.10.1.tgz
       x86_64: sha256:11eb5fa9a88e5971e71713aa277dbd916b7d368c6625844cacffa1c42b8df60c
+  '29.10.2':
+    linux:
+      # https://download.docker.com/linux/static/stable/aarch64/docker-rootless-extras-29.10.2.tgz
+      aarch64: sha256:9cdadfde2a77c27308ed06d0b610e9ddaf8b21449cb38f99f674020de91fc932
+      # https://download.docker.com/linux/static/stable/armel/docker-rootless-extras-29.10.2.tgz
+      armel: sha256:5bd076dd4e26b45b03c613310822203aa4db332220693357379359a5074fcd38
+      # https://download.docker.com/linux/static/stable/armhf/docker-rootless-extras-29.10.2.tgz
+      armhf: sha256:52d8e0804aa8473d8d227e09a902ba670fad9de48089decbd446b9eedad54862
+      # https://download.docker.com/linux/static/stable/x86_64/docker-rootless-extras-29.10.2.tgz
+      x86_64: sha256:6d5c1ca19b94d47a7fe07af0156fb1a228728880d2a45baaa013afa39bf2d200
